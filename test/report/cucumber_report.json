@@ -1,0 +1,382 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 92490488700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.setUp()"
+            }
+          }
+        ],
+        "line": 6,
+        "name": "Crear usuario y validar datos",
+        "description": "",
+        "id": "gestión-de-usuarios-en-reqres-api;crear-usuario-y-validar-datos",
+        "after": [
+          {
+            "result": {
+              "duration": 347650900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.tearDown()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 3185112900,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "Se realiza el envio de una solicitud POST al endpoint \"/users\" con los datos:",
+            "match": {
+              "arguments": [
+                {
+                  "val": "/users",
+                  "offset": 55
+                }
+              ],
+              "location": "testAPI.se_realiza_el_envio_de_una_solicitud_POST_al_endpoint_con_los_datos(String,DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "name",
+                  "job"
+                ],
+                "line": 8
+              },
+              {
+                "cells": [
+                  "Test User",
+                  "Automation Engineer"
+                ],
+                "line": 9
+              }
+            ],
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 10919100,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "Se valida la respuesta y debe tener el código de estado 201",
+            "match": {
+              "arguments": [
+                {
+                  "val": "201",
+                  "offset": 56
+                }
+              ],
+              "location": "testAPI.se_valida_la_respuesta_y_debe_tener_el_código_de_estado(int)"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 868582300,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "extraigo el ID del usuario creado",
+            "match": {
+              "location": "testAPI.extraigo_el_ID_del_usuario_creado()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 29656800,
+              "error_message": "java.lang.IllegalArgumentException: Invalid number of path parameters. Expected 1, was 0. Undefined path parameters are: id.\r\n\tat java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)\r\n\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)\r\n\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)\r\n\tat org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)\r\n\tat org.codehaus.groovy.reflection.CachedConstructor.doConstructorInvoke(CachedConstructor.java:60)\r\n\tat org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrap.callConstructor(ConstructorSite.java:86)\r\n\tat org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:57)\r\n\tat org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:263)\r\n\tat org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)\r\n\tat io.restassured.internal.RequestSpecificationImpl.assertCorrectNumberOfPathParams(RequestSpecificationImpl.groovy:1277)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\r\n\tat org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)\r\n\tat groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)\r\n\tat groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1333)\r\n\tat groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1088)\r\n\tat groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)\r\n\tat groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:790)\r\n\tat io.restassured.internal.RequestSpecificationImpl.invokeMethod(RequestSpecificationImpl.groovy)\r\n\tat org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.call(PogoInterceptableSite.java:46)\r\n\tat org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.callCurrent(PogoInterceptableSite.java:57)\r\n\tat org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:176)\r\n\tat io.restassured.internal.RequestSpecificationImpl.sendRequest(RequestSpecificationImpl.groovy:1161)\r\n\tat io.restassured.internal.RequestSpecificationImpl.this$2$sendRequest(RequestSpecificationImpl.groovy)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\r\n\tat org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)\r\n\tat groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)\r\n\tat groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1333)\r\n\tat groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1088)\r\n\tat groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)\r\n\tat groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:790)\r\n\tat io.restassured.internal.RequestSpecificationImpl.invokeMethod(RequestSpecificationImpl.groovy)\r\n\tat org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.call(PogoInterceptableSite.java:46)\r\n\tat org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:166)\r\n\tat io.restassured.internal.filter.SendRequestFilter.filter(SendRequestFilter.groovy:30)\r\n\tat io.restassured.filter.Filter$filter.call(Unknown Source)\r\n\tat org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)\r\n\tat io.restassured.filter.Filter$filter$0.call(Unknown Source)\r\n\tat io.restassured.internal.filter.FilterContextImpl.next(FilterContextImpl.groovy:72)\r\n\tat io.restassured.filter.time.TimingFilter.filter(TimingFilter.java:56)\r\n\tat io.restassured.filter.Filter$filter$0.call(Unknown Source)\r\n\tat org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)\r\n\tat io.restassured.filter.Filter$filter.call(Unknown Source)\r\n\tat io.restassured.internal.filter.FilterContextImpl.next(FilterContextImpl.groovy:72)\r\n\tat io.restassured.filter.FilterContext$next.call(Unknown Source)\r\n\tat io.restassured.internal.filter.CsrfFilter.filter(CsrfFilter.groovy:70)\r\n\tat io.restassured.filter.Filter$filter.call(Unknown Source)\r\n\tat org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)\r\n\tat io.restassured.filter.Filter$filter.call(Unknown Source)\r\n\tat io.restassured.internal.filter.FilterContextImpl.next(FilterContextImpl.groovy:72)\r\n\tat io.restassured.filter.FilterContext$next.call(Unknown Source)\r\n\tat io.restassured.internal.RequestSpecificationImpl.applyPathParamsAndSendRequest(RequestSpecificationImpl.groovy:1704)\r\n\tat io.restassured.internal.RequestSpecificationImpl.this$2$applyPathParamsAndSendRequest(RequestSpecificationImpl.groovy)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\r\n\tat org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)\r\n\tat groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)\r\n\tat groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1333)\r\n\tat groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1088)\r\n\tat groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)\r\n\tat groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:790)\r\n\tat io.restassured.internal.RequestSpecificationImpl.invokeMethod(RequestSpecificationImpl.groovy)\r\n\tat org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.call(PogoInterceptableSite.java:46)\r\n\tat org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.callCurrent(PogoInterceptableSite.java:57)\r\n\tat org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:203)\r\n\tat io.restassured.internal.RequestSpecificationImpl.applyPathParamsAndSendRequest(RequestSpecificationImpl.groovy:1710)\r\n\tat io.restassured.internal.RequestSpecificationImpl.this$2$applyPathParamsAndSendRequest(RequestSpecificationImpl.groovy)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\r\n\tat org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)\r\n\tat groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)\r\n\tat groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1333)\r\n\tat groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1088)\r\n\tat groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)\r\n\tat groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:790)\r\n\tat io.restassured.internal.RequestSpecificationImpl.invokeMethod(RequestSpecificationImpl.groovy)\r\n\tat org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.call(PogoInterceptableSite.java:46)\r\n\tat org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.callCurrent(PogoInterceptableSite.java:57)\r\n\tat org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallCurrent(CallSiteArray.java:49)\r\n\tat org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:171)\r\n\tat org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:203)\r\n\tat io.restassured.internal.RequestSpecificationImpl.get(RequestSpecificationImpl.groovy:172)\r\n\tat io.restassured.internal.RequestSpecificationImpl.get(RequestSpecificationImpl.groovy)\r\n\tat seleniumgluecode.API.testAPI.se_realiza_el_envío_una_solicitud_GET_al_endpoint(testAPI.java:58)\r\n\tat ✽.When se realiza el envío una solicitud GET al endpoint \"/users/{id}\"(API/testAPI.feature:12)\r\n",
+              "status": "failed"
+            },
+            "line": 12,
+            "name": "se realiza el envío una solicitud GET al endpoint \"/users/{id}\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "/users/{id}",
+                  "offset": 51
+                }
+              ],
+              "location": "testAPI.se_realiza_el_envío_una_solicitud_GET_al_endpoint(String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 13,
+            "name": "se valida respuesta debe tener el código de estado 200",
+            "match": {
+              "arguments": [
+                {
+                  "val": "200",
+                  "offset": 51
+                }
+              ],
+              "location": "testAPI.se_valida_respuesta_debe_tener_el_código_de_estado(int)"
+            },
+            "keyword": "Then "
+          }
+        ]
+      }
+    ],
+    "name": "Gestión de usuarios en ReqRes API",
+    "description": "Como tester de automatización\r\nQuiero crear y validar un usuario en la API\r\nPara asegurarme que la creación y consulta funcionen correctamente",
+    "id": "gestión-de-usuarios-en-reqres-api",
+    "keyword": "Feature",
+    "uri": "API/testAPI.feature"
+  },
+  {
+    "line": 1,
+    "elements": [
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 7811685100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.setUp()"
+            }
+          }
+        ],
+        "line": 4,
+        "name": "Ingresar a la url con usuario y contraseña y redirigirse a la tabla de gastos",
+        "description": "",
+        "id": "tabla-de-gastos;ingresar-a-la-url-con-usuario-y-contraseña-y-redirigirse-a-la-tabla-de-gastos",
+        "after": [
+          {
+            "result": {
+              "duration": 299025900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.tearDown()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 111256900,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "El usuario se encuentre en la pagina de inicio",
+            "match": {
+              "location": "TestUi.el_usuario_se_encuentre_en_la_pagina_de_inicio()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 345407700,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "Digita el usuario \"testuser\" y la contraseña \"testpassword\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "testuser",
+                  "offset": 19
+                },
+                {
+                  "val": "testpassword",
+                  "offset": 46
+                }
+              ],
+              "location": "TestUi.digita_el_usuario_y_la_contraseña(String,String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 31087946400,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "Da clic en el boton log in",
+            "match": {
+              "location": "TestUi.da_clic_en_el_boton_log_in()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 82501400,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "Debe permitir el ingreso",
+            "match": {
+              "location": "TestUi.debe_permitir_el_ingreso()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 9335300,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "y se debe redirigirse a la tabla de gastos",
+            "match": {
+              "location": "TestUi.y_se_debe_redirigirse_a_la_tabla_de_gastos()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 16336200,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "Validar que muestre 6 transacciones en la tabla",
+            "match": {
+              "arguments": [
+                {
+                  "val": "6",
+                  "offset": 20
+                }
+              ],
+              "location": "TestUi.validar_que_muestre_transacciones_en_la_tabla(int)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 34130800,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "Validar que el balance total sea de 350",
+            "match": {
+              "arguments": [
+                {
+                  "val": "350",
+                  "offset": 36
+                }
+              ],
+              "location": "TestUi.validar_que_el_balance_total_sea_de(int)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 23031600,
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "Validar que la tendencia a la baja es del %7",
+            "match": {
+              "arguments": [
+                {
+                  "val": "7",
+                  "offset": 43
+                }
+              ],
+              "location": "TestUi.validar_que_la_tendencia_a_la_baja_es_del(int)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 23411300,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "Validar que el credito disponible sea de 17,800",
+            "match": {
+              "arguments": [
+                {
+                  "val": "17,800",
+                  "offset": 41
+                }
+              ],
+              "location": "TestUi.validar_Credito_Disponible(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 26224600,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "Validar que la dueda a la fecha sea de 180",
+            "match": {
+              "arguments": [
+                {
+                  "val": "180",
+                  "offset": 39
+                }
+              ],
+              "location": "TestUi.validar_que_la_dueda_a_la_fecha_sea_de(int)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 85849700,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "Validar que los valores positivos sean de color verde y ser 4",
+            "match": {
+              "arguments": [
+                {
+                  "val": "4",
+                  "offset": 60
+                }
+              ],
+              "location": "TestUi.validar_que_los_valores_positivos_sean_de_color_verde_y_ser(int)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 33965400,
+              "status": "passed"
+            },
+            "line": 16,
+            "name": "Validar que los valores negativos sean de color rojo y ser 2",
+            "match": {
+              "arguments": [
+                {
+                  "val": "2",
+                  "offset": 59
+                }
+              ],
+              "location": "TestUi.validar_que_los_valores_negativos_sean_de_color_rojo_y_ser(int)"
+            },
+            "keyword": "And "
+          }
+        ]
+      }
+    ],
+    "name": "Tabla de gastos",
+    "description": "Como usuario deseo ingresar a tabla de gastos y validar los valores almacenados",
+    "id": "tabla-de-gastos",
+    "keyword": "Feature",
+    "uri": "testUi.feature"
+  }
+]

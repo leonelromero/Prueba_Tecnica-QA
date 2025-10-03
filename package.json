@@ -1,0 +1,14 @@
+{
+  "name": "prueba_practica",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "report": "node index.js"
+  },
+  "author": "Leo",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "multiple-cucumber-html-reporter": "^3.9.3"
+  }
+}
